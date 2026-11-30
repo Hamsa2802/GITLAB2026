@@ -1,4 +1,6 @@
-main()
+int main()
 {
-	printf("Hi world");
+	printf("ait");
+	printf("chikkamagaluru");
+
 }
